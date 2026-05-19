@@ -1,6 +1,7 @@
+streamlit 
 numpy
 pandas
-#facerecognition
+
 scikit-learn 
 dlib-bin
 
@@ -13,5 +14,7 @@ bcrypt
 segno 
 pillow
 
-streamlit 
-
+librosa
+ #detect load and edit audeio files etc. 
+resemblyzer 
+#analyze voice 
